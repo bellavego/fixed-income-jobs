@@ -21,15 +21,9 @@ Fixed income jobs in the US: rates, credit, municipal and securitized products t
 
 Jump to: [First jobs, 0-2 years (11)](#first-jobs-0-2-years-11) · [Internships and summer programs (8)](#internships-and-summer-programs-8) · [2-5 years (40)](#2-5-years-40) · [6+ years and senior titles (6)](#6-years-and-senior-titles-6) · [New in the last 3 days (4)](#new-in-the-last-3-days-4)
 
-**Closest lists:** [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs) · [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027) · [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
+**Closest lists:** [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs) · [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Credit Analyst Jobs and Underwriting Jobs](https://github.com/bellavego/credit-analyst-jobs) · [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027) · [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 First jobs come first, then internships, then 2-5 years, then senior roles.
-
-**71 open postings from 44 employers on our board** (69 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Morgan Stanley (9), Voya Financial (5), Barclays (3), Point72 (3), S&P Global (3), AllianceBernstein (2). 36 postings state pay and 2 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/fixed-income-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## First jobs, 0-2 years (11)
 
@@ -126,6 +120,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Fixed Income Solutions Architect, Vice President - Global Markets - Markets & Investment Solutions | New York, NY | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d65793f&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
 | VP or Director, Repo Trader / US Fixed Income Financing | New York, NY | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=a5e2c89&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
 | Senior Research Analyst - Non-Investment Grade Credit | Chicago, IL | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=0c10212&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
+
+## This list in numbers
+
+**71 open postings from 44 employers on our board** (69 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morgan Stanley (9), Voya Financial (5), Barclays (3), Point72 (3), S&P Global (3), AllianceBernstein (2). 36 postings state pay and 2 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/fixed-income-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
