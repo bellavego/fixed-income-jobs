@@ -4,7 +4,7 @@ Fixed income jobs in the US: rates, credit, municipal and securitized products t
 
 **66 jobs free to read.** Updated January 1, 2027, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/finance/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 6 newest roles here now ([titles](#new-in-the-last-3-days-6)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 11 newest roles here now ([titles](#new-in-the-last-3-days-11)).
 
 **Posted since Dec 22: 13 jobs**
 
@@ -20,7 +20,7 @@ Fixed income jobs in the US: rates, credit, municipal and securitized products t
 - **Jan 31** · [2027 Global Investments Credit Research Intern](https://www.bellavego.com/jobs/aflac-2027-global-investments-credit-research-intern-fe8a8bd?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-closing) · Aflac · New York, NY · Summer 2027 · $39K-$73K yearly rate
 - **Feb 27** · [VP or Director, Repo Trader / US Fixed Income Financing](https://www.bellavego.com/jobs/bmo-capital-markets-vp-or-director-repo-trader-us-fixed-income-financing-a5e2c89?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-closing) · BMO Capital Markets · New York, NY · 5+ yrs · $275K a year
 
-Jump to: [First jobs, 0-2 years (10)](#first-jobs-0-2-years-10) · [Internships and summer programs (8)](#internships-and-summer-programs-8) · [2-5 years (42)](#2-5-years-42) · [6+ years and senior titles (6)](#6-years-and-senior-titles-6) · [New in the last 3 days (6)](#new-in-the-last-3-days-6)
+Jump to: [First jobs, 0-2 years (10)](#first-jobs-0-2-years-10) · [Internships and summer programs (8)](#internships-and-summer-programs-8) · [2-5 years (42)](#2-5-years-42) · [6+ years and senior titles (6)](#6-years-and-senior-titles-6) · [New in the last 3 days (11)](#new-in-the-last-3-days-11)
 
 **Closest lists:** [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs) · [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Credit Analyst Jobs and Underwriting Jobs](https://github.com/bellavego/credit-analyst-jobs) · [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027) · [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -112,12 +112,17 @@ First jobs come first, then internships, then 2-5 years, then senior roles.
 | [Voya Financial](https://www.bellavego.com/firms/voya-financial?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.firm) | [SVP, Client Portfolio Manager - Fixed Income](https://www.bellavego.com/jobs/voya-financial-svp-client-portfolio-manager-fixed-income-b614adb?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.role) | Atlanta, GA | 8+ yrs (est.) | $175K-$200K | Nov 30 | [Apply](https://www.bellavego.com/jobs/voya-financial-svp-client-portfolio-manager-fixed-income-b614adb?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.apply) |
 | Boutique Recruiting | [Senior Vice President of Business Development- Fixed Income](https://www.bellavego.com/jobs/boutique-recruiting-via-boutique-recruit-senior-vice-president-of-business-development-fixed-income-1c80f1a?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.role) | Nevada | 7+ yrs | $150K-$200K | Dec 9 | [Apply](https://www.bellavego.com/jobs/boutique-recruiting-via-boutique-recruit-senior-vice-president-of-business-development-fixed-income-1c80f1a?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.apply) |
 
-## New in the last 3 days (6)
+## New in the last 3 days (11)
 
 These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
+| 2028 / Americas / West Palm Beach / FICC and Equities, Sales and Trading / Summer Analyst | West Palm Beach, FL | Summer 2028 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=ed3d2ca&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
+| 2028 / Americas / San Francisco / FICC and Equities, Sales and Trading / Summer Analyst | San Francisco, CA | Summer 2028 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=49604b2&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
+| 2028 / Americas / Houston / FICC and Equities, Sales and Trading / Summer Analyst | Houston, TX | Summer 2028 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=f3ce3f5&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
+| 2028 / Americas / New York / FICC and Equities, Sales and Trading / Summer Analyst | New York, NY | Summer 2028 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=96b02b3&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
+| 2028 / Americas / Boston / FICC and Equities, Sales and Trading / Summer Analyst | Boston, MA | Summer 2028 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b694794&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
 | 2028 Securitized Products Summer Analyst (Internship) - Sales & Trading | New York, NY | Summer 2028 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b2adfd8&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
 | 2028 Structured Credit Summer Analyst | Atlanta, GA | Summer 2028 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=67816f5&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
 | 2028 Fixed Income Research Summer Analyst Program (New York) | New York, NY | Summer 2028 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=0060712&utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.locked-trial) |
@@ -127,7 +132,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 ## This list in numbers
 
-**76 open postings from 46 employers on our board** (72 different jobs; some are posted once per office).
+**81 open postings from 46 employers on our board** (77 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Morgan Stanley (9), Voya Financial (5), Barclays (3), Point72 (3), S&P Global (3), AllianceBernstein (2). 43 postings state pay and 3 state a closing date.
 
