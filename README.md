@@ -10,9 +10,11 @@ Fixed income jobs in the US: rates, credit, municipal and securitized products t
 
 - [Fixed Income Division - AN - US Rates Financing Trading (New York)](https://www.bellavego.com/jobs/morgan-stanley-fixed-income-division-an-us-rates-financing-trading-new-york-08dcf53?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-free) · Morgan Stanley · New York, NY · 0-2 yrs (est.) · posted Dec 25
 - [Securitized Products Research Analyst, US Fixed Income](https://www.bellavego.com/jobs/nomura-securitized-products-research-analyst-us-fixed-income-97e1d3e?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-free) · Nomura · New York, NY · 1+ yr · $110K-$135K a year · posted Dec 22
-- [Senior Research Analyst - Non-Investment Grade Credit](https://www.bellavego.com/jobs/neuberger-berman-senior-research-analyst-non-investment-grade-credit-0c10212?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-free) · Neuberger Berman · Chicago, IL · 5+ yrs · $175K-$225K a year · posted Dec 29
 - [Rates Salesperson](https://www.bellavego.com/jobs/citigroup-rates-salesperson-288e0cf?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-free) · Citigroup · New York, NY · 2+ yrs · $86K-$195K a year · posted Dec 28
+- [Senior Associate, ABF/Asset-Backed Finance / Structured Credit](https://www.bellavego.com/jobs/orix-corporation-usa-senior-associate-abf-asset-backed-finance-structured-credit-d0e0d40?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-free) · ORIX Corporation USA · New York, NY · 3+ yrs · $120K-$140K a year · posted Dec 23
 - [Fixed Income Solutions Architect, Vice President - BlackRock Global Markets…](https://www.bellavego.com/jobs/blackrock-fixed-income-solutions-architect-vice-president-blackrock-global-marke-d65793f?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.top-free) · BlackRock · New York, NY · 5+ yrs (est.) · $225K a year · posted Dec 29
+
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
 
 **Closing in the next 60 days (3 jobs)**
 
@@ -148,6 +150,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=fixed-income-jobs&utm_content=fixed-income-jobs.answers).
 
